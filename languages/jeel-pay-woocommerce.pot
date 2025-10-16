@@ -1,0 +1,178 @@
+# Copyright (C) 2024 Jeel Pay for WooCommerce
+# This file is distributed under the same license as the Jeel Pay for WooCommerce package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Jeel Pay for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://jeel.co\n"
+"POT-Creation-Date: 2024-10-16 00:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language-Team: Jeel Pay <support@jeel.co>\n"
+
+#: jeel-pay-for-woocommerce.php:68
+msgid "Settings"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:29
+msgid "Jeel Pay"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:31
+msgid "Accept installment payments through Jeel Pay - Study Now Pay Later platform"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:42
+msgid "Enable/Disable"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:44
+msgid "Enable Jeel Pay"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:47
+msgid "Title"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:49
+msgid "Payment method title that customers see during checkout"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:50
+msgid "Pay in Installments with Jeel"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:54
+msgid "Description"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:56
+msgid "Payment method description that customers see during checkout"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:57
+msgid "Study Now, Pay Later. Split your payment into 4 easy installments with no interest."
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:62
+msgid "Sandbox Mode"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:64
+msgid "Enable Sandbox Mode"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:66
+msgid "Use sandbox environment for testing"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:69
+msgid "Sandbox Client ID"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:71
+#: includes/class-jeel-pay-gateway.php:77
+#: includes/class-jeel-pay-gateway.php:83
+#: includes/class-jeel-pay-gateway.php:89
+msgid "Get your credentials from Jeel Pay dashboard"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:75
+msgid "Sandbox Client Secret"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:81
+msgid "Production Client ID"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:87
+msgid "Production Client Secret"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:93
+msgid "Show Cost Breakdown"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:95
+msgid "Display installment cost breakdown on checkout page"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:99
+msgid "Debug Mode"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:101
+msgid "Enable logging"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:103
+msgid "Log events for debugging purposes"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:106
+msgid "Webhook URL"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:108
+msgid "Configure this URL in your Jeel Pay dashboard"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:127
+msgid "Mobile Number"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:139
+msgid "Mobile number is required for Jeel Pay"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:145
+msgid "Please enter a valid mobile number (05XXXXXXXX)"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:182
+msgid "Payment error: "
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:212
+msgid "Installment Plan"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:264
+msgid "Down Payment"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:265
+msgid "Number of Installments"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:266
+msgid "Installment Amount"
+msgstr ""
+
+#: includes/class-jeel-pay-gateway.php:267
+msgid "Total Amount"
+msgstr ""
+
+#: includes/class-jeel-pay-webhook.php:108
+msgid "Jeel Pay payment completed. Installment Plan ID: %s"
+msgstr ""
+
+#: includes/class-jeel-pay-webhook.php:120
+msgid "Customer approved Jeel Pay agreement. Awaiting down payment."
+msgstr ""
+
+#: includes/class-jeel-pay-webhook.php:136
+msgid "Customer rejected Jeel Pay agreement"
+msgstr ""
+
+#: includes/class-jeel-pay-webhook.php:137
+msgid "Customer cancelled Jeel Pay checkout"
+msgstr ""
+
+#: includes/class-jeel-pay-webhook.php:138
+msgid "Jeel Pay installment request expired"
+msgstr ""
+
+#: includes/class-jeel-pay-webhook.php:141
+msgid "Jeel Pay payment failed"
+msgstr ""

@@ -1,0 +1,155 @@
+/**
+ * Jeel Pay Frontend Styles
+ *
+ * @package Jeel_Pay_WooCommerce
+ */
+
+/* Jeel Pay payment fields */
+.jeel-pay-fields {
+    margin: 15px 0;
+}
+
+.jeel-pay-fields .form-row {
+    padding: 0;
+}
+
+.jeel-pay-fields input[type="tel"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.jeel-pay-fields input[type="tel"]:focus {
+    border-color: #96588a;
+    outline: none;
+    box-shadow: 0 0 0 1px #96588a;
+}
+
+/* Cost breakdown section */
+#jeel-cost-breakdown {
+    background: #f8f9fa;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+#jeel-cost-breakdown h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #333;
+    border-bottom: 2px solid #96588a;
+    padding-bottom: 10px;
+}
+
+#jeel-breakdown-content .shop_table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0;
+    background: white;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+#jeel-breakdown-content .shop_table tr {
+    border-bottom: 1px solid #e0e0e0;
+}
+
+#jeel-breakdown-content .shop_table tr:last-child {
+    border-bottom: none;
+}
+
+#jeel-breakdown-content .shop_table td {
+    padding: 12px 15px;
+    font-size: 14px;
+}
+
+#jeel-breakdown-content .shop_table td:first-child {
+    color: #666;
+    font-weight: 500;
+}
+
+#jeel-breakdown-content .shop_table td:last-child {
+    text-align: right;
+    color: #333;
+    font-weight: 600;
+}
+
+#jeel-breakdown-content .shop_table tr:last-child td {
+    font-size: 16px;
+    padding: 15px;
+    background: #f8f9fa;
+}
+
+/* Payment method icon */
+.woocommerce-checkout #payment ul.payment_methods li label[for="payment_method_jeel_pay"] {
+    display: flex;
+    align-items: center;
+}
+
+.woocommerce-checkout #payment ul.payment_methods li label[for="payment_method_jeel_pay"]::before {
+    content: "💳";
+    margin-right: 8px;
+    font-size: 18px;
+}
+
+/* Loading state */
+.jeel-pay-loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.jeel-pay-loading::after {
+    content: "";
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    margin-left: 10px;
+    border: 2px solid #96588a;
+    border-radius: 50%;
+    border-top-color: transparent;
+    animation: jeel-spin 0.6s linear infinite;
+}
+
+@keyframes jeel-spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Error messages */
+.jeel-pay-error {
+    background: #fff3cd;
+    border: 1px solid #ffc107;
+    border-radius: 4px;
+    padding: 10px 15px;
+    margin: 10px 0;
+    color: #856404;
+}
+
+/* Success messages */
+.jeel-pay-success {
+    background: #d4edda;
+    border: 1px solid #28a745;
+    border-radius: 4px;
+    padding: 10px 15px;
+    margin: 10px 0;
+    color: #155724;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    #jeel-cost-breakdown {
+        padding: 15px;
+    }
+    
+    #jeel-cost-breakdown h3 {
+        font-size: 16px;
+    }
+    
+    #jeel-breakdown-content .shop_table td {
+        padding: 10px;
+        font-size: 13px;
+    }
+}
